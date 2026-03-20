@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nadia's Garden Planner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sky-background"></div>
+    
+    <nav class="ghibli-nav">
+        <div class="nav-container">
+            <div class="nav-brand">🍃 Portofolio Website</div>
+            <div class="nav-links">
+                <a href="#" class="nav-item active" data-page="todo-page">Study Plan</a>
+                <a href="#" class="nav-item" data-page="about-page">About Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div id="todo-page" class="page active">
+            <header class="ghibli-header">
+                <h1>Daily Forest Tasks</h1>
+                <p class="subtitle">"A heart's a heavy burden." — Howl's Moving Castle</p>
+            </header>
+
+            <div class="ghibli-card">
+                <div class="toolbar">
+                    <button id="open-modal-btn" class="ghibli-btn">Add New Seed 🌰</button>
+                </div>
+
+                <div class="notion-style-table">
+                    <div class="gh-thead">
+                        <div>Status</div>
+                        <div>Date</div>
+                        <div>Task Name</div>
+                        <div>Priority</div>
+                        <div></div>
+                    </div>
+                    <div id="todo-list-body"></div>
+                </div>
+            </div>
+
+            <section class="cal-section">
+                <div class="cal-title">
+                    <h2>Garden Calendar</h2>
+                    <span>March 2026</span>
+                </div>
+                <div class="cal-grid" id="calendar-grid"></div>
+            </section>
+        </div>
+
+        <div id="about-page" class="page">
+            <div class="about-ghibli-card">
+                <div class="profile-section">
+                    <div class="avatar-container">
+                        <img src="https://i.pinimg.com/736x/82/ab/35/82ab35156a6830580970098906913401.jpg" alt="">
+                    </div>
+                    <div class="profile-info">
+                        <h2>Nadia Amalia</h2>
+                        <span class="tag">Highschool Student</span>
+                        <p class="bio">Pelajar yang mendedikasikan waktu untuk mendalami disiplin matematika serta eksplorasi dunia pemrograman. Sangat antusias terhadap perkembangan teknologi dan terus mengasah logika untuk menciptakan solusi yang inovatif.</p>
+                    </div>
+                </div>
+                
+                <div class="grid-details">
+                    <div class="info-box">
+                        <h3>🌱 Growth</h3>
+                        <p>Mathematics, Web Dev, Logical Thinking</p>
+                    </div>
+                    <div class="info-box">
+                        <h3>✨ Magic Tools</h3>
+                        <p>HTML5, CSS3, JavaScript</p>
+                    </div>
+                    <div class="info-box">
+                        <h3>✉️ Letter</h3>
+                        <p>hardhininadia@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="task-modal" class="modal">
+        <div class="modal-content ghibli-card">
+            <h3>Plant a Task</h3>
+            <input type="text" id="task-title" placeholder="What will you grow today?">
+            <div class="row">
+                <input type="date" id="task-date">
+                <select id="task-priority">
+                    <option value="High">High (Red Rose)</option>
+                    <option value="Medium">Medium (Sunflower)</option>
+                    <option value="Low">Low (Clover)</option>
+                </select>
+            </div>
+            <div class="modal-footer">
+                <button id="close-modal" class="text-btn">Cancel</button>
+                <button id="save-task" class="ghibli-btn">Plant it!</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
